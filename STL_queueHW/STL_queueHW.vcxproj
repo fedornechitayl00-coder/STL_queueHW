@@ -139,9 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Ingredient.h" />
     <ClInclude Include="MyQueue.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\STL_queue\STL_queue\Person.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
