@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="STL_queueHW/STL_queueHW.vcxproj" Id="2e0acf6e-2076-499d-a138-d19b422f7707" />
+</Solution>
