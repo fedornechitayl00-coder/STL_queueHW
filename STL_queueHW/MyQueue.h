@@ -16,13 +16,12 @@ public:
 		return false;
 	}
 
-	T first()const {
+	U first()const {
 		if (queueArray.empty()) throw "queue is empty";
-		return *queueArray.back();
+		return queueArray.back();
 	}
 
 	void push(U value) {
-		if (queueArray.empty()) throw "queue is empty";
 		queueArray.push_back(value);
 	}
 
@@ -31,9 +30,14 @@ public:
 		queueArray.pop_back();
 	}
 
+	int size() {
+		return queueArray.size();
+	}
+
 	void show()const {
 		for (int i = 0; i < queueArray.size(); i++) {
-			cout << queueArray[i];
+			cout << queueArray[i] << " ";
 		}
+		cout << endl;
 	}
 };
