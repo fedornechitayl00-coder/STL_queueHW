@@ -33,8 +33,12 @@ public:
 		std::cout << name << "\ntime to cook: " << time_inMinutes << " minutes" << std::endl;
 	}
 	
-	bool operator<(const Ingredient& right) const&
+	bool operator<(const Ingredient& other) const&
 	{
-		return time_inMinutes < right.time_inMinutes;
+		return time_inMinutes < other.time_inMinutes;
+	}
+
+	bool operator==(const Ingredient& other) const {
+		return name == other.name && time_inMinutes == other.time_inMinutes;
 	}
 };

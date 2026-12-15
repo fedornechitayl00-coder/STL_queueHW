@@ -1,8 +1,6 @@
 #pragma once
 #include <iostream>
 #include <vector>
-using std::cout;
-using std::endl;
 
 
 template <typename U>
@@ -36,8 +34,8 @@ public:
 
 	void show()const {
 		for (int i = 0; i < queueArray.size(); i++) {
-			cout << queueArray[i] << " ";
+			std::cout << queueArray[i] << " ";
 		}
-		cout << endl;
+		std::cout << std::endl;
 	}
 };
