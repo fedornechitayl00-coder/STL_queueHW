@@ -2,8 +2,6 @@
 #include <string>
 #include <iostream>
 
-using std::cout;
-
 class Ingredient {
 protected:
 	std::string name;
@@ -19,20 +17,20 @@ public:
 	}
 
 	std::string getName() {
-
+		return name;
 	}
 	void setName(std::string name) {
-
+		this->name = name;
 	}
 	int getTime_inMinutes() {
-
+		return time_inMinutes;
 	}
 	void setTime_inMinutes() {
-
+		this->time_inMinutes = time_inMinutes;
 	}
 
 	void showInfo()const {
-		cout << name << "\ntime to cook: " << time_inMinutes << " minutes" << std::endl;
+		std::cout << name << "\ntime to cook: " << time_inMinutes << " minutes" << std::endl;
 	}
 	
 	bool operator<(const Ingredient& right) const&
